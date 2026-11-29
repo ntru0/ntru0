@@ -1,5 +1,5 @@
 
-![](https://github.com//Your_GIF_Name.gif](https://github.com/ntru0/ntru0/blob/main/bardicsprite.gif)
+![](https://github.com/ntru0/ntru0/blob/main/bardicsprite.gif)
 
 Hello, internet!
 
